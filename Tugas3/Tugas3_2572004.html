@@ -1,0 +1,47 @@
+<!-- 2572004 - Deven Gerrard Kartamihardja -->
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>SettingWeb - 2572004</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h2>Ubah Warna Halaman</h2>
+        <div class="field">
+            <label>Pilih Warna Latar Belakang:</label>
+            <select id="bgCol">
+                <option value="white">Putih</option>
+                <option value="red">Merah</option>
+                <option value="blue">Biru</option>
+                <option value="green">Hijau</option>
+                <option value="yellow">Kuning</option>
+            </select>
+        </div>
+        <div class="field">
+            <label>Pilih Warna Tombol:</label>
+            <select id="btnCol">
+                <option value="blue">Biru</option>
+                <option value="red">Merah</option>
+                <option value="green">Hijau</option>
+                <option value="yellow">Kuning</option>
+                <option value="white">Putih</option>
+            </select>
+        </div>
+        <div class="field">
+            <label>Pilih Warna Teks:</label>
+            <select id="txtCol">
+                <option value="red">Merah</option>
+                <option value="blue">Biru</option>
+                <option value="green">Hijau</option>
+                <option value="yellow">Kuning</option>
+                <option value="black">Hitam</option>
+            </select>
+        </div>
+        <button id="mainBtn" onclick="applyChanges()">Ganti Warna</button>  
+        <div id="textOutput"></div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

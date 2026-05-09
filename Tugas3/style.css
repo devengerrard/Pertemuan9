@@ -1,0 +1,43 @@
+body {
+  font-family: sans-serif;
+  transition: all 0.5s;
+  display: flex;
+  justify-content: center;
+  padding-top: 50px;
+  background-color: white;
+}
+
+.container {
+  background: white;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  width: 80%;
+  text-align: center;
+}
+
+.field {
+  margin: 15px 0;
+  text-align: left;
+}
+
+select {
+  width: 100%;
+  padding: 8px;
+}
+
+#mainBtn {
+  width: 100%;
+  padding: 10px;
+  background-color: blue;
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+#textOutput {
+  margin-top: 20px;
+  font-weight: bold;
+  font-size: 1.2em;
+}
